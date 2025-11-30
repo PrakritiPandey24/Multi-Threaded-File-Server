@@ -26,3 +26,9 @@ Each client connection runs in its own thread, and all file access is protected 
 - Built and tested on Pop!_OS (Ubuntu-based)
 
 ---
+
+## Future Improvements
+- Add more file operations (delete, rename, list)
+- Support multiple users
+- Add an authentication method
+- Create a terminal based client program 
